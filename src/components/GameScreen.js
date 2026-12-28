@@ -1,7 +1,7 @@
-export default function GameScreen(){
+export default function GameScreen({ name }){
     return (
         <div>
-            <h1>Nome do jogo</h1>
+        <h1>{ name }</h1>
             <p>Sobre o jogo</p>
         </div>
     );
