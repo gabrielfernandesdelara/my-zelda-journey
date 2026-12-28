@@ -1,8 +1,8 @@
-export default function GameScreen({ name }){
+export default function GameScreen({ name, about }){
     return (
         <div>
-        <h1>{ name }</h1>
-            <p>Sobre o jogo</p>
+            <h1>{ name }</h1>
+            <p>{ about }</p>
         </div>
     );
 }
