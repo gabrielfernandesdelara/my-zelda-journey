@@ -5,11 +5,13 @@ export default function Home() {
     <div>
       <GameScreen 
       name="Zelda Ocarina of Time" 
-      about="Remake que esse jogo merecia" 
+      about="Remake que esse jogo merecia"
+      time={20} 
       />
       <GameScreen
       name="Zelda Tears of The Kingdom"
       about="Ainda preciso jogar esse jogo lindo"
+      time={0}
       />
     </div>
   );
