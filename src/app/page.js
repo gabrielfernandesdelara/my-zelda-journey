@@ -6,7 +6,9 @@ export default function Home() {
       <GameScreen 
       name="Zelda Ocarina of Time" 
       about="Remake que esse jogo merecia"
-      time={20} 
+      time={20}
+      character="/games/link-oot.png" 
+      characterName="Link oot"
       />
       <GameScreen
       name="Zelda Tears of The Kingdom"
