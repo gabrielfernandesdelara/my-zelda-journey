@@ -7,6 +7,7 @@ export default function Home() {
       name="Zelda Ocarina of Time" 
       about="Remake que esse jogo merecia"
       time={20}
+      rating={5}
       character="/games/link-oot.png" 
       characterName="Link oot"
       background="/games/fundo-oot.png"
