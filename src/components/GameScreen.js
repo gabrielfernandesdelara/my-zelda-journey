@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function GameScreen({ name, about, time, character, characterName, background, backgroundAlt, rating }){
+export default function GameScreen({ name, about, time, character, characterName, background, backgroundAlt, rating, finished }){
     return (
         <div className="min-h-svh bg-black text-white flex items-center relative">
             {background && <Image src={ background } alt={ backgroundAlt } fill className="object-cover"/>}
@@ -16,6 +16,7 @@ export default function GameScreen({ name, about, time, character, characterName
                         <p>{ about }</p>
                         <p>Horas de jogo: { time } </p>
                         {rating && <p>Nota: { rating }</p>}
+                        {finished && <p>Completado</p>}
                     </div>
                 </div>
             </div>

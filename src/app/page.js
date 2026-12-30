@@ -12,6 +12,7 @@ export default function Home() {
       characterName="Link oot"
       background="/games/fundo-oot.png"
       backgroundAlt="Fundo da capa do oot de switch 2"
+      finished={true}
       />
       <GameScreen
       name="Zelda Tears of The Kingdom"
